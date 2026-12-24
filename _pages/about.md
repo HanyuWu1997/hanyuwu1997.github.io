@@ -30,7 +30,14 @@ redirect_from:
 - *2025.06*: &nbsp;🎉🎉 Paper collaborated with Miaomiao Chen was published in Separation and Purification Technology!
 
 # 📝 Publications
-- [18] [Breaking water-structure constraints by Hofmeister effects in interfacial polymerization for polyamide membranes.](https://www.nature.com/articles/s41467-026-78649-9)   Qingchen Tang, Hao Chen, Yu Chen, ***<u>Hanyu Wu</u>***, Xingwang Meng, Wu Jin, Panjia Jiang, Yizhou Zhang & Xunda Feng\*, **Nature Communications** 2026.
+- [20] [Identical-Backbone Polybenzimidazole Blends for Anion Exchange Membranes in Water Electrolysis.](https://doi.org/10.1021/acsami.6c21529) Yu Yang # ; Wusheng Zuo # ; Shijie Ge; ***<u>Hanyu Wu</u>***; Jingjing Zhang\* ; Biao Wang\* , **ACS Applied Materials & Interfaces** 2026.
+<p></p>
+
+- [19] [Molecular insights into the role of polymerizable group architecture in lyotropic assembly of zwitterionic amphiphiles from coarse-grained molecular dynamics simulations.](https://www.sciencedirect.com/science/article/abs/pii/S0021979726022496)   ***<u>Hanyu Wu</u>***\*, Jiabin Yin, Miaomiao Chen, Changxin Li, Xunda Feng\*, **Journal of Colloid and Interface Science** 2027, 731, 142072.
+<div><img src='images/JCIS.png' alt="sym" width="60%" style='position:relative; top: 50%; left: 50%; transform: translate(-50%,0%);'></div>
+<p></p>
+
+- [18] [Breaking water-structure constraints by Hofmeister effects in interfacial polymerization for polyamide membranes.](https://www.nature.com/articles/s41467-026-78649-9)   Qingchen Tang, Hao Chen, Yu Chen, ***<u>Hanyu Wu</u>***, Xingwang Meng, Wu Jin, Panjia Jiang, Yizhou Zhang & Xunda Feng\*, **Nature Communications** 2026, 17, 11709.
 <p></p>
 
 - [17] [Interfacial rheology for physics-based structuring of polyamide desalination membranes.](https://www.nature.com/articles/s44286-026-00419-7)  Qingchen Tang, Panjia Jiang, Hao Chen, ***<u>Hanyu Wu</u>***, Yu Chen, Wu Jin, Xingwang Meng, Denghui Li, Shan Chang, Zhiyang Zhu, Xinglin Lu\*, Song-Chuan Zhao, Yizhou Zhang, Menachem Elimelech\*, Xunda Feng\*, **Nature Chemical Engineering** 2026, 3, 390-401.
