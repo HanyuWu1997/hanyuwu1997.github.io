@@ -23,11 +23,11 @@ redirect_from:
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Paper collaborated with Yu Yang Chen was published in ACS Applied Materials & Interfaces! 
+- *2026.11*: &nbsp;🎉🎉 Hanyu Wu's paper was accepted by Journal of Colloid and Interface Science!
 - *2026.10*: &nbsp;🎉🎉 Paper collaborated with Qingchen Tang was published in  was published in Nature Communications! 
 - *2026.07*: &nbsp;🎉🎉 Paper collaborated with Qingchen Tang was published in  was published in Nature Chemical Engineering! 
 - *2026.01*: &nbsp;🎉🎉 Paper collaborated with Shijie Ge was published in Advanced Composites and Hybrid Materials!
-- *2025.09*: &nbsp;🎉🎉 Hanyu Wu's single-author paper was accepted by The Journal of Physical Chemistry B! 
-- *2025.06*: &nbsp;🎉🎉 Paper collaborated with Miaomiao Chen was published in Separation and Purification Technology!
 
 # 📝 Publications
 - [20] [Identical-Backbone Polybenzimidazole Blends for Anion Exchange Membranes in Water Electrolysis.](https://doi.org/10.1021/acsami.6c21529) Yu Yang # ; Wusheng Zuo # ; Shijie Ge; ***<u>Hanyu Wu</u>***; Jingjing Zhang\* ; Biao Wang\* , **ACS Applied Materials & Interfaces** 2026.
@@ -37,7 +37,7 @@ redirect_from:
 <div><img src='images/JCIS.png' alt="sym" width="60%" style='position:relative; top: 50%; left: 50%; transform: translate(-50%,0%);'></div>
 <p></p>
 
-- [18] [Breaking water-structure constraints by Hofmeister effects in interfacial polymerization for polyamide membranes.](https://www.nature.com/articles/s41467-026-78649-9)   Qingchen Tang, Hao Chen, Yu Chen, ***<u>Hanyu Wu</u>***, Xingwang Meng, Wu Jin, Panjia Jiang, Yizhou Zhang & Xunda Feng\*, **Nature Communications** 2026, 17, 11709.
+- [18] [Breaking water-structure constraints by Hofmeister effects in interfacial polymerization for polyamide membranes.](https://www.nature.com/articles/s41467-026-78649-9) Qingchen Tang, Hao Chen, Yu Chen, ***<u>Hanyu Wu</u>***, Xingwang Meng, Wu Jin, Panjia Jiang, Yizhou Zhang & Xunda Feng\*, **Nature Communications** 2026, 17, 11709.
 <p></p>
 
 - [17] [Interfacial rheology for physics-based structuring of polyamide desalination membranes.](https://www.nature.com/articles/s44286-026-00419-7)  Qingchen Tang, Panjia Jiang, Hao Chen, ***<u>Hanyu Wu</u>***, Yu Chen, Wu Jin, Xingwang Meng, Denghui Li, Shan Chang, Zhiyang Zhu, Xinglin Lu\*, Song-Chuan Zhao, Yizhou Zhang, Menachem Elimelech\*, Xunda Feng\*, **Nature Chemical Engineering** 2026, 3, 390-401.
